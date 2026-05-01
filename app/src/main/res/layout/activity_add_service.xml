@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Back row -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+            <TextView android:id="@+id/btnBackAdd"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:text="←" android:textSize="20sp"
+                android:textColor="#6A0DAD" android:gravity="center"/>
+            <TextView android:id="@+id/tvAddServiceTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Add New Service" android:textSize="20sp"
+                android:textStyle="bold" android:textColor="#1A1A1A"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <!-- Image picker -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Service Image" android:textColor="#1A1A1A"
+            android:textStyle="bold" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:id="@+id/ivServicePreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_service_placeholder"
+                android:background="#EEEEEE"/>
+
+            <LinearLayout
+                android:id="@+id/btnPickImage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="10dp"
+                android:orientation="horizontal"
+                android:background="@drawable/btn_purple"
+                android:padding="8dp"
+                android:gravity="center">
+
+                <TextView android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📷 Pick Image"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"/>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Service Name -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Service Name" android:textColor="#1A1A1A"
+            android:textStyle="bold" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etServiceName"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:hint="e.g. Haircut and Blow Dry"
+            android:background="@drawable/input_selector"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:textSize="14sp" android:layout_marginBottom="14dp"/>
+
+        <!-- Category Spinner -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Category" android:textColor="#1A1A1A"
+            android:textStyle="bold" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+        <Spinner android:id="@+id/spinnerServiceCategory"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/input_selector"
+            android:paddingStart="10dp" android:layout_marginBottom="14dp"/>
+
+        <!-- Description -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Description" android:textColor="#1A1A1A"
+            android:textStyle="bold" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etServiceDescription"
+            android:layout_width="match_parent" android:layout_height="80dp"
+            android:hint="What does this service include?"
+            android:background="@drawable/input_selector"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="12dp"
+            android:inputType="textMultiLine" android:gravity="top"
+            android:textSize="14sp" android:layout_marginBottom="14dp"/>
+
+        <!-- Price -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Price (Rs.)" android:textColor="#1A1A1A"
+            android:textStyle="bold" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etServicePrice"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:hint="e.g. 1500"
+            android:background="@drawable/input_selector"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:inputType="numberDecimal" android:textSize="14sp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Duration -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Duration (minutes)" android:textColor="#1A1A1A"
+            android:textStyle="bold" android:textSize="13sp"
+            android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etServiceDuration"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:hint="e.g. 45"
+            android:background="@drawable/input_selector"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:inputType="number" android:textSize="14sp"
+            android:layout_marginBottom="24dp"/>
+
+        <Button android:id="@+id/btnSaveService"
+            android:layout_width="match_parent" android:layout_height="54dp"
+            android:text="Save Service"
+            android:background="@drawable/btn_purple"
+            android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold"/>
+
+        <View android:layout_width="match_parent" android:layout_height="24dp"/>
+    </LinearLayout>
+</ScrollView>
